@@ -1,0 +1,17 @@
+1. A server port is a logical communication endpoint on a server that allows different network services or applications to send and receive data over a network
+
+2. 0-65,535
+
+3. 16 bits
+
+4. 	Port	Service
+	21	FTP
+	22	SSH
+	23	Telnet
+	25	SMTP
+	53	DNS
+	80	HTTP
+	110	POP3
+	143	IMAP
+	443	HTTPS
+	3306	MySQL
